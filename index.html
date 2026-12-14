@@ -102,6 +102,34 @@
       border-top: 1px solid var(--border);
       margin: 28px 0;
     }
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 14px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--fg);
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #FFFFFF;
+      border-color: var(--accent);
+    }
+    .btn:hover {
+      opacity: 0.92;
+      text-decoration: none;
+    }
     .footer {
       font-size: 13px;
       color: var(--muted);
@@ -125,6 +153,21 @@
       <div>
         <div class="eyebrow">Openstyle Mobile · com.openstyle.mobile</div>
         <h1>Política de Privacidade / Privacy Policy</h1>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="pill">Download Oficial · v1.0.0 · 100% Local</div>
+      <h2>Baixe o Openstyle Mobile (Android)</h2>
+      <p>
+        Transcreva áudios ao vivo ou do WhatsApp/Telegram <strong>100% offline no aparelho</strong> com
+        <strong>Cohere Transcribe 2.0</strong> e player sincronizado palavra por palavra (10 ms).
+        Código aberto sob licença MIT.
+      </p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="https://github.com/Maheidem/openstyle-mobile/releases/latest" rel="noopener noreferrer">Baixar APK Assinado v1.0.0</a>
+        <a class="btn" href="https://play.google.com/apps/testing/com.openstyle.mobile" rel="noopener noreferrer">Google Play (Acesso Antecipado)</a>
+        <a class="btn" href="https://github.com/Maheidem/openstyle-mobile" rel="noopener noreferrer">Código-Fonte (GitHub)</a>
       </div>
     </div>
 
